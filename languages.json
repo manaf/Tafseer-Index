@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "source": "qul.tarteel.ai",
   "languages": {
     "ar": {
@@ -1304,6 +1304,466 @@
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/german-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/german-rowwad/{juz}.json",
           "juz_fp": ["78475d25", "a16f73f8", "cbaa7b8f", "9bca62e3", "d6ac1d57", "6d379d04", "4493d76f", "54ad3857", "7fe0f528", "10eb69bf", "ddef99c8", "725f4bc0", "abe8b6b3", "756efc66", "17cf7c1a", "ce0df333", "f77a6958", "4d8b281c", "5bae285d", "2cec5d3a", "6fef872e", "84301142", "a86aa139", "3393cecc", "7c705882", "9d596874", "374b90b8", "f013fd18", "4b71935c", "9dd66614"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ne": {
+      "name_en": "Nepali",
+      "name_native": "नेपाली",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900002,
+          "slug": "nepali-bayan-maani",
+          "name": "तफ़सीर बयान मआनी अल-क़ुरआन",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nepali-bayan-maani/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nepali-bayan-maani/{juz}.json",
+          "juz_fp": ["d3bccf9b", "bfacb1a8", "ed074835", "90a7f789", "f9273082", "bda84581", "07802952", "81e8ef39", "6e439e43", "d7d41af2", "8c586467", "8c72262e", "6245b229", "0dc97b80", "3fe1de0a", "9d764519", "980cde17", "e8c36ffb", "ccd7d547", "b96ba840", "5ab11c89", "fdbe30d5", "e86718e0", "485c5a9c", "ec32dc32", "dd55ee58", "6b8edb92", "a37af691", "f2bcddaa", "f405e346"],
+          "kind": "tafsir"
+        }
+      ]
+    },
+    "nl": {
+      "name_en": "Dutch",
+      "name_native": "Nederlands",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900003,
+          "slug": "dutch-rowwad",
+          "name": "Vertaling van de betekenis – Centrum van Pionier Vertalers",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/dutch-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/dutch-rowwad/{juz}.json",
+          "juz_fp": ["6585dc6c", "dac9c35a", "6b74b192", "5822b7a6", "939b6b02", "ffeeb8fe", "822796e5", "deba431b", "1dc2789e", "52d91941", "763f32ee", "a579d6b3", "a65e5890", "4f46c380", "f32f6507", "a3010076", "44eae4a7", "cde58042", "5bb11f57", "bccf436d", "62565ecd", "1ffd8712", "7339086a", "80ac4a05", "da88906d", "b63b6e43", "9534380d", "cd6c4f77", "ef5011be", "ff6007ad"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "sv": {
+      "name_en": "Swedish",
+      "name_native": "Svenska",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900004,
+          "slug": "swedish-rowwad",
+          "name": "Översättning av innebörder – Rowad översättning",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swedish-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swedish-rowwad/{juz}.json",
+          "juz_fp": ["b9212e66", "777e3303", "f951720a", "b9ff163f", "93ca9b1a", "80d99172", "51d098a9", "119e52b2", "6450fec6", "7f152ba8", "51a9983a", "c6976a02", "ef809b8d", "d4856a9e", "9a75de41", "c90810cf", "80f4344b", "24a409c9", "cb9593b4", "808d0586", "70cfc444", "bb286aa5", "e69cee7f", "1c644cb3", "8b091bd0", "6289c662", "78306037", "1134b422", "a8bdbe0a", "04c4f2b5"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "pt": {
+      "name_en": "Portuguese",
+      "name_native": "Português",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900005,
+          "slug": "portuguese-helmi-nasr",
+          "name": "Tradução dos significados – Helmy Nasr",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/portuguese-helmi-nasr/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/portuguese-helmi-nasr/{juz}.json",
+          "juz_fp": ["17b88a2c", "29524bd3", "1217dd6f", "53a4462d", "7ed68dd8", "d8ace089", "16783561", "3de8b48d", "a8d905a4", "8bcf3ec6", "9b94e40c", "2b81e77a", "ce755828", "8016fa77", "2b65cfc5", "70fcdc94", "d0f0b8c3", "ca292a0f", "e7740207", "c2fb7ce7", "bb9fb3dd", "7b230257", "381a2361", "077291a8", "b582c8d4", "9f60bc54", "0fa7838b", "0ce18a4e", "0e946059", "c7617558"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "el": {
+      "name_en": "Greek",
+      "name_native": "Ελληνικά",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900006,
+          "slug": "greek-rowwad",
+          "name": "Μετάφραση των νοημάτων – Κέντρο Μεταφράσεων Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/greek-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/greek-rowwad/{juz}.json",
+          "juz_fp": ["a57d3cc1", "01a6cefb", "38b3ec85", "5f4ce055", "8dfc32dc", "d14e5050", "2ab0deeb", "a065f340", "428e7ff1", "55ece558", "02893c3e", "5f011891", "9e5d6fd2", "8aafed69", "d1a0c0d8", "256d42c4", "7d8d4f0f", "41b204b5", "05e8ceda", "354be0be", "0956c612", "6cba36b2", "45966659", "204d1ab9", "41f75280", "41254e03", "e3321408", "7a0cae15", "aeb1d7bb", "8702704e"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "hr": {
+      "name_en": "Croatian",
+      "name_native": "Hrvatski",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900007,
+          "slug": "croatian-rowwad",
+          "name": "Prijevod značenja – Prevoditeljski centar Ruvvad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/croatian-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/croatian-rowwad/{juz}.json",
+          "juz_fp": ["6e646bf6", "d6e13307", "dad0d44e", "39d832c1", "68e42333", "49e0223f", "bae7ad01", "1de46443", "c20b3453", "11d62104", "afcd454c", "f5981f2f", "33e9a0fa", "da0ce920", "6fd1b9f1", "ce98f55d", "ed7ccf12", "b1076498", "be8ef9e1", "14a26401", "c4f21bba", "efe37b86", "54790d79", "a6a07b66", "73db2178", "9ea4f805", "d3cc813c", "cb82bba0", "6b0afbcf", "de1b9dd9"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "lt": {
+      "name_en": "Lithuanian",
+      "name_native": "Lietuvių",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900008,
+          "slug": "lithuanian-rowwad",
+          "name": "Reikšmių vertimas – Ruad vertimų centras",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/lithuanian-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/lithuanian-rowwad/{juz}.json",
+          "juz_fp": ["8024279a", "ef7c78d7", "7c027ce6", "420d894b", "5f60ff71", "c58f342c", "29f1bfad", "593b0366", "524df436", "51499019", "bdb39cfc", "87e2b495", "6d63e8e1", "9920045f", "2f93ff75", "90f2bfbf", "e3f3c584", "d2287247", "d67b9b3d", "17891beb", "4de62997", "9a359e2a", "cb01fb96", "6e3241a8", "b76b2537", "df0e48e5", "e809978d", "fc5885b6", "22972c56", "88f9d5f9"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "uk": {
+      "name_en": "Ukrainian",
+      "name_native": "Українська",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900009,
+          "slug": "ukrainian-yakubovych",
+          "name": "Переклад значень – Михайло Якубович",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/ukrainian-yakubovych/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/ukrainian-yakubovych/{juz}.json",
+          "juz_fp": ["201c3a84", "7a791f93", "0a10254f", "ba387975", "f6c9da08", "d4ccfd5e", "64049480", "29487f1b", "700087c2", "9064a006", "211783a6", "b49f5600", "024a27b6", "e2078730", "c166defe", "90b93b72", "82eed433", "fdf9f10f", "50856cd6", "1364cc54", "c5aa195d", "d717bdc9", "01885b0b", "77ede123", "1363f2c4", "06ccdc95", "c909fd49", "776e2c70", "9bfbd6ec", "954ae5b8"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ka": {
+      "name_en": "Georgian",
+      "name_native": "ქართული",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900010,
+          "slug": "georgian-rowwad",
+          "name": "მნიშვნელობების თარგმანი – Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/georgian-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/georgian-rowwad/{juz}.json",
+          "juz_fp": ["52e7c384", "30aaac8e", "e2bce37a", "f6d91295", "0164268b", "b72531cc", "e97993a9", "6d4332d7", "009ed042", "62f0da07", "8f0df154", "751e5346", "8411e34b", "6cda5749", "38ec56ae", "9d5a538b", "7552d845", "285c12d6", "0cbd0f1b", "99986e04", "37fff08b", "dd112171", "b3a05e70", "e094801b", "5b4b0c97", "688c9960", "9f7bd12a", "9680f596", "a942a20e", "d656dbd4"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "sw": {
+      "name_en": "Swahili",
+      "name_native": "Kiswahili",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900011,
+          "slug": "swahili-rowwad",
+          "name": "Tarjama ya maana mbalimbali – Kituo cha Tarjama cha Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swahili-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swahili-rowwad/{juz}.json",
+          "juz_fp": ["88979525", "1ecadc0e", "4d315c42", "d97bf31e", "36bf488b", "8ea1935f", "28dd6705", "be3dc64f", "6374743b", "28b05609", "68ca49c6", "4bd10e42", "0c9b119e", "bff7a914", "a16b12e0", "bbef3165", "ebf13925", "4fbb2282", "884aabdb", "98ae4285", "1359f47a", "8240e702", "3cd4204c", "2523a7fa", "dade708c", "8c7b0a46", "1f3023c9", "9368b355", "b724b3a5", "7ce20897"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ha": {
+      "name_en": "Hausa",
+      "name_native": "Hausa",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900012,
+          "slug": "hausa-gumi",
+          "name": "Fassarar Ma'anoni – Abubakar Gumi",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/hausa-gumi/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/hausa-gumi/{juz}.json",
+          "juz_fp": ["26eb5bce", "ab72fb85", "2367b397", "1e715c0c", "12e9de04", "80e93926", "b9cc1d81", "a6ba0e87", "d14b457a", "bb0adb6d", "a724deff", "c84c6ab2", "d34f6f50", "44fadb8a", "db954beb", "fd0bfb8d", "e0e02c8e", "7f76b3d5", "562f2ad1", "0058de9c", "c83dcf6c", "648e7db6", "7d4a132f", "51c5fa92", "f7f88e60", "88d07f2f", "fc5d469e", "4a2f8667", "3740dd27", "f8cd8c5f"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mos": {
+      "name_en": "Mooré",
+      "name_native": "Mooré",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900013,
+          "slug": "moore-rowwad",
+          "name": "Mɑɑnɑ-rãmbã lebgre – Goɑmã lebgr sãntrã",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/moore-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/moore-rowwad/{juz}.json",
+          "juz_fp": ["0cd41641", "2b4c3523", "774b1d3c", "96f56e16", "c4777df8", "5950e52e", "8d39523e", "4719d9e1", "bb12baa4", "aec90078", "e8de4e36", "6f643eb9", "4b6d7669", "4898b7aa", "ee77a475", "48605a74", "2c1b4a68", "7ef7c4d6", "313b49f0", "b183cc93", "c2c5943c", "34410de9", "2c3dd687", "08aafa22", "3c687680", "4e2487d7", "22db4f06", "19905713", "d140f6b4", "43d4b327"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "om": {
+      "name_en": "Oromo",
+      "name_native": "Afaan Oromoo",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900014,
+          "slug": "oromo-rowwad",
+          "name": "Hiikaa hiikaawwanii – Wiirtuu Ruwwaada Tarjamaa",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/oromo-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/oromo-rowwad/{juz}.json",
+          "juz_fp": ["521bcc99", "6df52aad", "ece88c42", "66f37a46", "a2b237c6", "741e4f61", "442694f6", "5673ac7d", "31d7fda8", "28acec27", "bc43b4bb", "c34b586b", "f6baa8c8", "48a2f265", "be37a449", "49f89731", "ed1d200b", "54f74b18", "3e4743a1", "8ecd18d4", "06f3dcc5", "69d93dfd", "91c66109", "e6e447ff", "fe922519", "a11f1521", "af1904da", "75df0f39", "da5f6829", "a7df328e"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "am": {
+      "name_en": "Amharic",
+      "name_native": "አማርኛ",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900015,
+          "slug": "amharic-sadiq",
+          "name": "የመልዕክት ትርጉም – በመሐመድ ሳዲቅ",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/amharic-sadiq/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/amharic-sadiq/{juz}.json",
+          "juz_fp": ["2cab79b5", "daece7be", "a6cb7dd7", "d49e91df", "6ce0d3a4", "277d548e", "92a5538a", "2ee7723f", "1c24d0fc", "1b5f742c", "79ee9770", "d9377fdd", "d095daaf", "1b6640e0", "037a9fce", "3cf73ba3", "ecb463e7", "3aff44e4", "f6880f57", "32cec7b0", "af867625", "cd3b19e9", "c47021fa", "e4362265", "0de0b778", "730c88e6", "7c5fb054", "729cdfb2", "2bce6333", "1fc816fc"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mg": {
+      "name_en": "Malagasy",
+      "name_native": "Malagasy",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900016,
+          "slug": "malagasy-rowwad",
+          "name": "Fandikana ny hevitra – Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/malagasy-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/malagasy-rowwad/{juz}.json",
+          "juz_fp": ["77e46a10", "8deec99c", "feda4fcb", "de72d5c4", "c0bc8cdd", "3f30a4e0", "eeae55d7", "6b80bf22", "47cd1752", "f20f38ff", "3af2b4dc", "7f548788", "3e150c2e", "d36cc5c1", "e89bed56", "656e2a40", "e71ed301", "a9279e9d", "5eede55b", "eaabe790", "d9f9e696", "95caed36", "eb973f23", "959e930e", "fe06d2de", "a2586b9b", "3a3a6711", "e9f25174", "593bdc3a", "8a8c245e"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ko": {
+      "name_en": "Korean",
+      "name_native": "한국어",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900017,
+          "slug": "korean-hamid-choi",
+          "name": "의미 번역 – 하미드 최",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/korean-hamid-choi/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/korean-hamid-choi/{juz}.json",
+          "juz_fp": ["2355f4aa", "a7c52856", "e2ed6189", "18c7b95d", "070caa77", "f73f9b8a", "a25b70b8", "e8b22663", "041e7336", "434435ea", "cb38cfe5", "077da75f", "1bbbc6e9", "1ce6a38d", "a0d05682", "7a04af00", "22158a58", "10025b76", "a0d49506", "5c9184c1", "3ea3cc57", "2c03b11e", "cee88bf7", "31fa495a", "40ea489c", "a5609eea", "49eb50dd", "9b72f8e0", "3fec6c72", "70c84e3d"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "kk": {
+      "name_en": "Kazakh",
+      "name_native": "Қазақша",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900018,
+          "slug": "kazakh-altai",
+          "name": "Мағыналарының аудармасы – Халифа Алтай",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kazakh-altai/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kazakh-altai/{juz}.json",
+          "juz_fp": ["110afdb0", "629cea50", "e6f2ab7b", "b13f8960", "4976c48f", "a4c6dca7", "c9e316a8", "07c04e28", "8f38bf69", "2218bdc6", "daaae605", "3d53c5e0", "b0ae124e", "31944b89", "428fa945", "69a62704", "ec81459b", "7b1f7fbb", "5dd321e2", "b12d4b43", "09ee9348", "473b8c8d", "70872be3", "c66850d4", "6f4c7979", "34902b7d", "de949e60", "3a6fe017", "225f03c0", "1783ea97"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "tg": {
+      "name_en": "Tajik",
+      "name_native": "Тоҷикӣ",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900019,
+          "slug": "tajik-rowwad",
+          "name": "Тарҷумаи маъноҳо – Маркази тарҷумаи «Руввод»",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/tajik-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/tajik-rowwad/{juz}.json",
+          "juz_fp": ["78799e41", "4f803cf4", "316d1a06", "b31f311d", "a9945905", "bcfcf3c0", "b985793d", "752ad36a", "f095e091", "bb12b825", "4f1d61de", "a5025bc9", "95310d1b", "af9bc2ec", "84d4a699", "400a1b40", "86ee7ffa", "74867e75", "cbeed064", "435e58b7", "5f6d753c", "e8d9e07c", "92d55943", "184e265b", "f66bb5a7", "ced00aa5", "5644201e", "98e42ff3", "71d283d7", "f7c258a6"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900020,
+          "slug": "tajik-khoja-mirov",
+          "name": "Тарҷумаи маъноҳо – Хуҷамиров Хуҷамир",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/tajik-khoja-mirov/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/tajik-khoja-mirov/{juz}.json",
+          "juz_fp": ["c3d2f1cb", "2b4751c7", "9ce8433c", "c73fb68e", "06c09cb9", "50b5487c", "c871223d", "26c9656c", "67e09758", "ea3bee4f", "73993f9f", "14ad8798", "dec7a721", "b194d8b7", "a8dfe11d", "92edea57", "af76b30c", "a78299eb", "e5a9aa3d", "61111bd2", "b8b527f8", "98732e2c", "061f8795", "303abf18", "f01b9d79", "4b2ed124", "d490308e", "416dcb50", "fae92fcc", "eb3306c1"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "gu": {
+      "name_en": "Gujarati",
+      "name_native": "ગુજરાતી",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900021,
+          "slug": "gujarati-al-omari",
+          "name": "શબ્દોનું ભાષાંતર – રબ્બિલ ઉમરી",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/gujarati-al-omari/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/gujarati-al-omari/{juz}.json",
+          "juz_fp": ["eb50c738", "8909d1ad", "188c1016", "0b88e5ac", "f5f68fb9", "ab74e191", "3085bcca", "c5cae0f2", "a3b11655", "41431598", "92776c65", "e29e46e1", "24de087e", "e6c13851", "7e4d948e", "9fd54b5d", "497bb99e", "39b808ea", "600075d6", "ea53fb83", "6087ebdf", "44742c91", "2f69cd57", "e4e0d793", "889aadd7", "2dca28d9", "1d5015e7", "ba5ea953", "7435c4c9", "f35f8d3d"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "kn": {
+      "name_en": "Kannada",
+      "name_native": "ಕನ್ನಡ",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900022,
+          "slug": "kannada-hamza-butur",
+          "name": "ಅರ್ಥಗಳ ಅನುವಾದ – ಹಂಝ ಪುತ್ತೂರು",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kannada-hamza-butur/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kannada-hamza-butur/{juz}.json",
+          "juz_fp": ["d80e29e7", "760fbc04", "dd4da1bd", "68cfc328", "732db567", "f12bc9e5", "cc40d3be", "015a714d", "f881c59b", "9ae4b10f", "66daa3d3", "7e61fdaf", "a395047d", "8e0a7fb3", "15c356eb", "ea37b252", "1f216540", "db02fb95", "9b870650", "d21673ae", "8b9d931f", "84c97d96", "19df7f23", "23f7d3f7", "ee0e3c7c", "57bbd468", "73178e96", "252129b7", "04d4d494", "04fbe945"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900023,
+          "slug": "kannada-bashir-misuri",
+          "name": "ಅರ್ಥಗಳ ಅನುವಾದ – ಬಶೀರ್ ಮೈಸೂರಿ",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kannada-bashir-misuri/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kannada-bashir-misuri/{juz}.json",
+          "juz_fp": ["61c69631", "ad4cafe9", "c88de08e", "128e7d8d", "1b5e2a87", "8e648726", "77eb576a", "0e41cd73", "69685ec3", "f6bc222d", "b147891f", "ba176e4a", "f3700be4", "540c6521", "e71eb5bb", "83497232", "fe31c773", "b1ef8958", "3dd7307f", "566aa2e0", "21220ac0", "86c48635", "3b445045", "e2ae62e4", "751ad8fd", "34535c50", "37edf434", "f7504d9e", "0649b5d5", "0cbbd4c2"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ceb": {
+      "name_en": "Bisaya",
+      "name_native": "Binisaya",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900024,
+          "slug": "bisaya-rowwad",
+          "name": "Paghubad sa mga kahulugan – Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/bisaya-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/bisaya-rowwad/{juz}.json",
+          "juz_fp": ["d573a1bc", "1dc684f8", "4a0d422d", "1c7092d2", "ca3b4aee", "fcff46d9", "e5bc2b11", "178704e5", "1d0061b8", "2fa7fc4e", "7acf2b66", "1e50935b", "5ffbccf4", "83d0c349", "b627f741", "e1d65d44", "b9d0c218", "2ce319ec", "3517319e", "81d80cc8", "55cf4815", "a24ed392", "eb9c177d", "8190229d", "416690ca", "ffb48b88", "d2e46490", "640f0b15", "890f2767", "1e0c479b"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mdh": {
+      "name_en": "Maguindanao",
+      "name_native": "Maguindanaon",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900025,
+          "slug": "maguindanao-rowwad",
+          "name": "Translation of the meanings – Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/maguindanao-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/maguindanao-rowwad/{juz}.json",
+          "juz_fp": ["905816f4", "3276e68f", "9495323a", "fdf0db5a", "fcd014e6", "2e003e01", "b4b5285a", "f9340b06", "9f358c4b", "062b7a3c", "03b2dad2", "d87c26b4", "371f18e5", "08019d3e", "d138a81d", "7d8d97db", "7053bc14", "cd9eddb0", "e5e8cf12", "089e8c14", "e1d54cfb", "65647424", "346b0db9", "ceb15bb1", "972f4ae9", "6616679c", "cf9e6a63", "de401e9e", "a105aa51", "0af2450a"],
           "kind": "translation"
         }
       ]
