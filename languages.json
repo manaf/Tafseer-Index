@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-03",
+  "updated": "2026-11-22",
   "source": "qul.tarteel.ai",
   "languages": {
     "ar": {
@@ -1285,6 +1285,25 @@
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Vietnamese@main/vietnamese-al-mukhtasar-in-interpreting-the-noble-quran/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Vietnamese/main/vietnamese-al-mukhtasar-in-interpreting-the-noble-quran/{juz}.json",
           "juz_fp": ["1fd61258", "63bb3fdd", "bf3142ce", "8495a528", "6b38b817", "b69da77e", "5dd1b692", "550be3d0", "714912dd", "853aae64", "0199919b", "835dd96d", "a3ac0a52", "2281a4f8", "e2448720", "4bb282d1", "4ef1777c", "000dec91", "d3c80e78", "192dcef8", "51a5c570", "ffea4dd1", "fde76ee1", "c281f4cb", "7843ee0f", "5fc1773b", "3dcbdaec", "d22b04e5", "559803ae", "6c2c792e"]
+        }
+      ]
+    },
+    "de": {
+      "name_en": "German",
+      "name_native": "Deutsch",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900001,
+          "slug": "german-rowwad",
+          "name": "Übersetzung der Bedeutungen – Rowwad",
+          "repo": "Tafseer-Additional",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/german-rowwad/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/german-rowwad/{juz}.json",
+          "juz_fp": ["78475d25", "a16f73f8", "cbaa7b8f", "9bca62e3", "d6ac1d57", "6d379d04", "4493d76f", "54ad3857", "7fe0f528", "10eb69bf", "ddef99c8", "725f4bc0", "abe8b6b3", "756efc66", "17cf7c1a", "ce0df333", "f77a6958", "4d8b281c", "5bae285d", "2cec5d3a", "6fef872e", "84301142", "a86aa139", "3393cecc", "7c705882", "9d596874", "374b90b8", "f013fd18", "4b71935c", "9dd66614"]
         }
       ]
     }
