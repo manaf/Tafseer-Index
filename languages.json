@@ -1303,7 +1303,8 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/german-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/german-rowwad/{juz}.json",
-          "juz_fp": ["78475d25", "a16f73f8", "cbaa7b8f", "9bca62e3", "d6ac1d57", "6d379d04", "4493d76f", "54ad3857", "7fe0f528", "10eb69bf", "ddef99c8", "725f4bc0", "abe8b6b3", "756efc66", "17cf7c1a", "ce0df333", "f77a6958", "4d8b281c", "5bae285d", "2cec5d3a", "6fef872e", "84301142", "a86aa139", "3393cecc", "7c705882", "9d596874", "374b90b8", "f013fd18", "4b71935c", "9dd66614"]
+          "juz_fp": ["78475d25", "a16f73f8", "cbaa7b8f", "9bca62e3", "d6ac1d57", "6d379d04", "4493d76f", "54ad3857", "7fe0f528", "10eb69bf", "ddef99c8", "725f4bc0", "abe8b6b3", "756efc66", "17cf7c1a", "ce0df333", "f77a6958", "4d8b281c", "5bae285d", "2cec5d3a", "6fef872e", "84301142", "a86aa139", "3393cecc", "7c705882", "9d596874", "374b90b8", "f013fd18", "4b71935c", "9dd66614"],
+          "kind": "translation"
         }
       ]
     }
