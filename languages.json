@@ -2247,6 +2247,146 @@
           "kind": "translation"
         }
       ]
+    },
+    "kab": {
+      "name_en": "Kabyle",
+      "name_native": "Taqbaylit",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900052,
+          "slug": "kabyle-at-mansour",
+          "name": "Tasuqilt – Ramdane At Mansour",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/kabyle-at-mansour/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/kabyle-at-mansour/{juz}.json",
+          "juz_fp": ["77928790", "7618266e", "b31a6e09", "9fc187fe", "68664d4f", "191e1b0f", "159971d8", "b2fd5115", "d0eebc85", "57dd9a09", "966c87f5", "5be000c9", "89ec62c6", "acc4687d", "3550f83c", "7b50a051", "8eb34799", "cf3e2fae", "c1ae73ba", "7575d885", "3fd97f66", "57ce46d4", "9b053fe1", "24200f7d", "1f291452", "6fa37e73", "687cb527", "adfbd9d1", "d6c2a83b", "63ef8e59"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "cs": {
+      "name_en": "Czech",
+      "name_native": "Čeština",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900053,
+          "slug": "czech-qul",
+          "name": "Překlad významů Koránu",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/czech-qul/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/czech-qul/{juz}.json",
+          "juz_fp": ["c6a61246", "5a293fd6", "b80c5010", "28d198bf", "1acfac6f", "28bdb18b", "e45866b6", "b906b011", "02a95bf5", "6b8da8ff", "845110f8", "b038b232", "beb0cc9e", "5884b176", "2923f361", "c665b075", "85c8acea", "098726ba", "183bc59f", "c8f367c1", "aa2b4825", "1aa4a193", "b3e0d5ec", "5c781d9c", "40570af4", "d8b11424", "08920746", "4e006a2f", "a871b6da", "509fc678"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "fi": {
+      "name_en": "Finnish",
+      "name_native": "Suomi",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900054,
+          "slug": "finnish-qul",
+          "name": "Koraanin merkitysten käännös",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/finnish-qul/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/finnish-qul/{juz}.json",
+          "juz_fp": ["ee908dbd", "c93fcadc", "ea36a4f5", "01e0195f", "28ae3ae7", "ecac243a", "3c64d3bb", "abecc286", "fdbac255", "ab6b425e", "0d57fda3", "3a8dbe85", "0922a893", "22cb716c", "1fb58354", "cf69203e", "be9693dc", "6d336b7f", "1c84e5d1", "580a125a", "85cd1cca", "edf00b59", "745cc8f0", "b88d4be7", "7c1ca3c9", "a3a6096e", "cb577adb", "13b3b903", "9acfc5b6", "2046cf54"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mrw": {
+      "name_en": "Maranao",
+      "name_native": "Mëranaw",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900055,
+          "slug": "maranao-qul",
+          "name": "Translation of the meanings",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/maranao-qul/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/maranao-qul/{juz}.json",
+          "juz_fp": ["2faf77f4", "114c0b5a", "7589d1e3", "d77173c6", "fc1bba53", "bf82c51b", "cea8c823", "8391becc", "bb4db212", "d48ad4e2", "ac43e160", "306dd275", "4ada628e", "fa28a1bc", "4ec75346", "669e8dba", "edb5ad89", "76e6e58a", "217d514e", "59ed7088", "d150c77e", "1c3aec97", "4624b45b", "b013192d", "feef71ee", "df7627fd", "60f1342c", "6c207712", "3b9baf65", "cdaca79c"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "no": {
+      "name_en": "Norwegian",
+      "name_native": "Norsk",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900056,
+          "slug": "norwegian-qul",
+          "name": "Oversettelse av Koranens betydninger",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/norwegian-qul/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/norwegian-qul/{juz}.json",
+          "juz_fp": ["864dc46d", "11c6eaa3", "a0e53f1a", "1085911a", "4bbdce26", "e71edb9b", "749d2da4", "4ca64a22", "1be66248", "059aa4e1", "b8f25008", "9f60d18e", "54b24b1c", "ebf85fcd", "b85f9b8a", "5d4cd767", "36709310", "89c61c6e", "0f1f0d5c", "02d37180", "2a6c51cd", "75608d49", "6a676953", "54af8cbf", "198fff90", "75a61bd7", "dae77d98", "730e5726", "c631324c", "e8604c15"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "pl": {
+      "name_en": "Polish",
+      "name_native": "Polski",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900057,
+          "slug": "polish-bielawski",
+          "name": "Przekład znaczeń – Józef Bielawski",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/polish-bielawski/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/polish-bielawski/{juz}.json",
+          "juz_fp": ["561fbedb", "87c29b81", "b645893b", "fe21daab", "23a0ae6c", "2b0ad432", "d41501f5", "92210c4c", "f54a3cf9", "c86f7f05", "8df38a93", "b3744540", "c48b493f", "87547ee3", "bb290dd9", "a411dc7a", "9c9955fc", "fc02915a", "b87d0822", "e312e11c", "bb11a38f", "06670933", "4513563a", "4da4b520", "9e60da37", "c825e66e", "cee64fa1", "bcda7a5e", "18decbd0", "de7127f8"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "tt": {
+      "name_en": "Tatar",
+      "name_native": "Татарча",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900058,
+          "slug": "tatar-qul",
+          "name": "Мәгънәләр тәрҗемәсе",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/tatar-qul/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/tatar-qul/{juz}.json",
+          "juz_fp": ["ce9ba80e", "f1027c20", "bbbd5006", "e63cba07", "f22ccec7", "2a151bdb", "2818d7a2", "8043f85d", "27dfad77", "ab8a6cb0", "6f7c32a9", "bffd7e2c", "02677847", "97812ab2", "395f99dc", "3596b8a5", "42a49221", "3d40bfb4", "2642774e", "2e3afc2b", "6534b934", "9420ab63", "b5466725", "c716b624", "5dac1659", "17cbb2e2", "9435762e", "e0607ce6", "bcf1cdd0", "661e6422"],
+          "kind": "translation"
+        }
+      ]
     }
   }
 }
