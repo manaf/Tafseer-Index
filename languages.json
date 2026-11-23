@@ -2387,6 +2387,26 @@
           "kind": "translation"
         }
       ]
+    },
+    "ce": {
+      "name_en": "Chechen",
+      "name_native": "Нохчийн",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900059,
+          "slug": "chechen-magomedov",
+          "name": "Translation of the meanings – Magomed Magomedov",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/chechen-magomedov/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/chechen-magomedov/{juz}.json",
+          "juz_fp": ["b05dd257", "e9b3adbc", "16606bd8", "ed72bf22", "09161df2", "768d76b8", "2bcb2b23", "8459191d", "80d0aa69", "b00f92b8", "fcc8a6cb", "a7fc3dc5", "c78dba86", "0dce9135", "327d2fe3", "505b4ea6", "1c22bca8", "0c34bbd0", "2e3d2439", "20d2a654", "ed204b1b", "6557e182", "024787ab", "aa1f7ca6", "38235f84", "6035638f", "be4a811c", "eac01a11", "53119a37", "a097524c"],
+          "kind": "translation"
+        }
+      ]
     }
   }
 }
