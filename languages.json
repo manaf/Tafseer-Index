@@ -1767,6 +1767,486 @@
           "kind": "translation"
         }
       ]
+    },
+    "aa": {
+      "name_en": "Afar",
+      "name_native": "Qafar af",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900026,
+          "slug": "afar-hamza",
+          "name": "Addaffakni maqnisiyya – Macmuud Qabdulqhaadir Camza",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/afar-hamza/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/afar-hamza/{juz}.json",
+          "juz_fp": ["fdabf098", "049238c1", "ff515f0c", "cc7a2ed4", "46622d53", "fdcdf95d", "54c42873", "d043ca28", "05639ad2", "53f4b530", "72388f17", "2c16ebe7", "b3f0ca3f", "5fad6a43", "3f8f827e", "068d2db1", "ab58deea", "1f1fa615", "7f546a34", "061464c5", "e12ab989", "fbb14965", "fba04e61", "c0e2dac6", "355e0062", "067d06d8", "c735c4b5", "a3236cee", "f789d697", "e3f99bf9"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ak": {
+      "name_en": "Akan",
+      "name_native": "Akan",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900027,
+          "slug": "akan-harun-ismail",
+          "name": "Translation of the meanings – Harun Ismail",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/akan-harun-ismail/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/akan-harun-ismail/{juz}.json",
+          "juz_fp": ["b5ae5433", "94f6b0d4", "95ffb1c1", "648964d0", "b3f2be68", "fb0ba316", "44eb855c", "dd140481", "28916839", "93d9aedb", "ba93aeb1", "07ed8dc4", "e9a51abf", "3e9634fb", "12622643", "35f2b803", "9e244d96", "113aca1c", "986e1a15", "4f3f1237", "3bd25c14", "f95a4062", "0d31cff9", "d898d739", "dc19d13b", "97539bdb", "02d0a576", "81d13e2e", "166e0354", "2b40afd7"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "nqo": {
+      "name_en": "N'Ko",
+      "name_native": "ߒߞߏ",
+      "direction": "rtl",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900028,
+          "slug": "nko-kante",
+          "name": "ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߝߏߘߋ߫ ߛߟߏ߬ߡߊ߯ߣߊ߫ ߞߊ߲ߕߍ߫",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nko-kante/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nko-kante/{juz}.json",
+          "juz_fp": ["f9a54b43", "ed52e8bb", "689e282b", "b0a1f06c", "34ae7702", "0a679794", "27a9b3be", "7c2a8900", "dd187e58", "310bff81", "77c4245f", "1f467ab2", "26f943c5", "0ef6a3ba", "88a5bae3", "a8613378", "138d1197", "07a9c3d6", "3ba036a5", "de6032cf", "cf58ab83", "3f847482", "3affad08", "1c36b7bf", "7bb89b3a", "3d8e0ffd", "dc9a2eb7", "b1b6895e", "0464f7ae", "564597a4"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900029,
+          "slug": "nko-baba-mamadi",
+          "name": "ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߓߊ߬ߓߊ߫ ߡߊ߬ߡߊߘߌ߫",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nko-baba-mamadi/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nko-baba-mamadi/{juz}.json",
+          "juz_fp": ["6a55c8c5", "3344b0a3", "d9d8dd34", "3772b590", "8b8bec47", "ddc40467", "3693069b", "f56d1ad3", "94568ac1", "f0c127ba", "9584f4aa", "6319a334", "cc8f5b9a", "fb2ebb5a", "e40e6c6c", "1668ce88", "a9b58eb5", "b69c93c6", "a0e5a587", "2506734c", "c5977875", "81961a62", "5b3c3660", "c49ddec6", "9f76f4c9", "8c7f37ac", "52b9964e", "b35ad884", "20c59546", "b1ab5793"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "bg": {
+      "name_en": "Bulgarian",
+      "name_native": "Български",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900030,
+          "slug": "bulgarian-quranenc",
+          "name": "Превод на значенията",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/bulgarian-quranenc/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/bulgarian-quranenc/{juz}.json",
+          "juz_fp": ["5640930d", "c4c5c07c", "ff9f4e5f", "b77fc047", "54975d57", "4db3d3bb", "de8a7b98", "514941c2", "d8e51d63", "81b5ee16", "566bdff8", "54f8e091", "a11eea21", "a2a195d3", "204caa00", "690dcf89", "7b632860", "3f15fc06", "8cadfa3f", "266762f7", "3ee4e1e6", "f25ad754", "82b120bc", "ea23f126", "255f1eb1", "593eeb69", "cef754b6", "aea4d80d", "87cce919", "23325dbb"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ca": {
+      "name_en": "Catalan",
+      "name_native": "Català",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900031,
+          "slug": "catalan-team",
+          "name": "Traducció dels significats – Equip de llengua catalana",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/catalan-team/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/catalan-team/{juz}.json",
+          "juz_fp": ["5939c5f6", "f88330e6", "f77c4ea3", "1707c0b4", "e34caa16", "6a4a1d72", "578bcfc8", "d433aa3f", "44748994", "c3f95c60", "4a03dd8c", "7bd23e44", "92b03503", "280490b9", "f692cfec", "c01f7c84", "5e074e87", "cc4ff85e", "b697b444", "da061ecc", "088013f7", "475da5cb", "1c870ded", "d8cca137", "32d9bb22", "9d0cda30", "effe549a", "9b840c07", "964bdf00", "d7dfc579"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "dag": {
+      "name_en": "Dagbani",
+      "name_native": "Dagbanli",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900032,
+          "slug": "dagbani-ghutubo",
+          "name": "Translation of the meanings – Muhammad Baba Ghutubo",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/dagbani-ghutubo/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/dagbani-ghutubo/{juz}.json",
+          "juz_fp": ["b5cc9408", "0ff61412", "6833cd7e", "7a695b2b", "f25244e3", "3d5c2952", "d0d928b8", "624e386d", "c9beaa1b", "d84b4845", "0703803d", "0521c3c5", "9d1bc4ae", "19fe4d4b", "d45707ed", "f1b6302c", "f2ca2650", "2bd58b87", "96b19616", "4240c861", "dd6fc9fa", "82a99886", "4eff317a", "f57ec538", "808bc55d", "f02007a4", "bad767d1", "c714c3aa", "1ea202c0", "985089e8"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "prs": {
+      "name_en": "Dari",
+      "name_native": "دری",
+      "direction": "rtl",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900033,
+          "slug": "dari-badakhshani",
+          "name": "ترجمه معانی – محمد انور بدخشانی",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/dari-badakhshani/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/dari-badakhshani/{juz}.json",
+          "juz_fp": ["2095b0ec", "0e69d585", "55c49948", "03484ce2", "66d8ee55", "2f3e36de", "4b75b810", "f88a3167", "081776af", "cd216eda", "1b5c3d89", "27798a99", "2a99ce57", "228e9af6", "068eea2b", "f6d10e01", "28bc714b", "97b425ca", "3792f21f", "4bf7aff7", "add49046", "0244b744", "adfc82ed", "69d8c291", "bcf70ed7", "9fde127d", "d1b22c47", "cb3b90f7", "d589c9fe", "4734f372"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "rw": {
+      "name_en": "Kinyarwanda",
+      "name_native": "Kinyarwanda",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900034,
+          "slug": "kinyarwanda-association",
+          "name": "Ibisobanuro bya Qur'an – Umuryango w'abayisilamu mu Rwanda",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kinyarwanda-association/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kinyarwanda-association/{juz}.json",
+          "juz_fp": ["bdc36588", "95051b78", "c50e8cd2", "a362f7ad", "df179dfa", "bae3559e", "7f5bb107", "d9946c2b", "302978df", "4806d885", "b65fb9b1", "7d89b67d", "84e967f8", "d052ab83", "bba69176", "7fe13e73", "984b6e72", "cdd993c8", "79117599", "fe26d157", "45728c93", "ab7ed911", "ceb4b37f", "934fdfdb", "d70faedd", "0ee72d3e", "1e198855", "b87217c4", "cdfc359e", "b69c4479"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "rn": {
+      "name_en": "Kirundi",
+      "name_native": "Ikirundi",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900035,
+          "slug": "kirundi-gahiti",
+          "name": "Translation of the meanings – Yusuf Gahiti",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kirundi-gahiti/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kirundi-gahiti/{juz}.json",
+          "juz_fp": ["555128cc", "c0736adc", "6b3fb965", "92a1354e", "d0286f32", "f2231993", "2647d07a", "43ef7ef7", "8c2dd647", "e5fb8b82", "b9416c2d", "13089cff", "6b6d06c8", "586edd28", "2334ae89", "ff5558f1", "53817b94", "1e4da34b", "f6db6bac", "063faf69", "b36b9df2", "20755b2c", "75a94671", "8d8a6c73", "9b535e26", "ed10456d", "4c281f1d", "e4e6a8ee", "7f27aa45", "60a241b5"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ln": {
+      "name_en": "Lingala",
+      "name_native": "Lingála",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900036,
+          "slug": "lingala-balangogo",
+          "name": "Bobongoli maloba – Mohamed Balingongo",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/lingala-balangogo/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/lingala-balangogo/{juz}.json",
+          "juz_fp": ["813d260f", "3e4250c5", "71dca411", "5bdaa61f", "47bd8845", "654e3156", "8add5eb9", "ff24ac04", "486c9516", "2e68fb52", "e8cf1da7", "27296708", "ac0a58be", "bd0358b8", "b9f21a3a", "c1295087", "e9a95294", "6444cd21", "ca62aa87", "dfe6fe45", "53b07a72", "aaac32f9", "fbfd074f", "eb7c35c2", "ccce50d5", "f58bacdd", "b4496ac1", "20eb57eb", "a69e3b70", "cabe048f"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mk": {
+      "name_en": "Macedonian",
+      "name_native": "Македонски",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900037,
+          "slug": "macedonian-scholars",
+          "name": "Превод на значењата – Група на учени од Македонија",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/macedonian-scholars/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/macedonian-scholars/{juz}.json",
+          "juz_fp": ["2407a849", "60e7a985", "46075ddb", "f4ee6adf", "73bfa630", "e201596c", "5e70c505", "66669623", "04918a54", "9c390018", "cd8fcf43", "f6fa4f53", "ba6c8826", "22826bf7", "97b899ab", "b7cab630", "5843321c", "793953fb", "810f1bd6", "d0ef8d31", "ae689262", "df3c51dc", "4fb9930d", "fe0c4637", "c8d56322", "bb0022f0", "ea37bb6a", "b6093f0b", "d4eb3066", "68556f79"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ms": {
+      "name_en": "Malay",
+      "name_native": "Bahasa Melayu",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900038,
+          "slug": "malay-basmeih",
+          "name": "Terjemahan makna – Abdullah Basmeih",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/malay-basmeih/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/malay-basmeih/{juz}.json",
+          "juz_fp": ["fbc2b430", "2b56529b", "6a9545ad", "f199b9b4", "3a23c072", "7aef6043", "5b8346d1", "0e279901", "f2b91142", "58edabee", "33a854e9", "db247731", "db7fdb40", "86b45327", "2654c55a", "a518d814", "ec8b4e0a", "2e344728", "469b81d9", "8f01a975", "4216b4af", "42c1cca2", "d9817c9e", "35a884e3", "3e9b7e1a", "6129769d", "9f02aec5", "a89a92d0", "a710c9aa", "8e31f11e"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "pa": {
+      "name_en": "Punjabi",
+      "name_native": "ਪੰਜਾਬੀ",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900039,
+          "slug": "punjabi-arif-haleem",
+          "name": "ਅਰਥਾਂ ਦਾ ਅਨੁਵਾਦ – ਆਰਿਫ਼ ਹਲੀਮ",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/punjabi-arif-haleem/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/punjabi-arif-haleem/{juz}.json",
+          "juz_fp": ["f4870a41", "2e9a96fd", "90ec484d", "169976a6", "30582099", "30d8e10c", "96acef04", "8056ef19", "ebde398a", "09d11161", "08372508", "6d63ff6b", "2f382574", "3e89f7c4", "277d1bef", "ff3f00fa", "4c496165", "4b5eb32e", "f8d8a55e", "edc1b950", "a4bf4a6a", "a09bcbe0", "da70c8e5", "eb3d4896", "f8bcf1a4", "ad515b9b", "912a746b", "1306cdc8", "bed858ac", "d12aaa53"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "ro": {
+      "name_en": "Romanian",
+      "name_native": "Română",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900040,
+          "slug": "romanian-islam4ro",
+          "name": "Traducerea sensurilor – Islam4ro",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/romanian-islam4ro/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/romanian-islam4ro/{juz}.json",
+          "juz_fp": ["f3bb295c", "53163b8b", "f8bc29f0", "c5dc66b9", "5df72c28", "2771dfdc", "d57d48a5", "1f384e80", "f58b7f30", "73fb1564", "af5816f2", "6e61fc83", "3c44c757", "17939b16", "eabaa6ef", "c22ef32a", "95f3ae16", "6b3f1cba", "3df4afc4", "58a56039", "df646df1", "746c98d5", "0e8b16a4", "edea0b5f", "2b4e1cfa", "3409fc73", "ea4c052d", "dc111efb", "6a6270f0", "738bd28a"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900041,
+          "slug": "romanian-grigore",
+          "name": "Traducerea sensurilor – George Grigore",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/romanian-grigore/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/romanian-grigore/{juz}.json",
+          "juz_fp": ["039a8f6d", "7dc7a5d5", "1590db5c", "def28e8b", "98a93cd7", "7933700a", "0057d64e", "787f5892", "036f4539", "3c44a10d", "020996f9", "1c98c67f", "11c8972b", "6ed9d151", "d04f16bd", "72d33727", "f6433564", "2c976de8", "6fcdebf0", "537ded3c", "2145f2ba", "741cf2b6", "502c960b", "4d12a5b6", "33461259", "40457c7e", "ee32080c", "25e63ad5", "17959e72", "140e9c1d"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "so": {
+      "name_en": "Somali",
+      "name_native": "Soomaali",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900042,
+          "slug": "somali-yaqoub",
+          "name": "Turjumida macnaha – Cabdullaahi Xasan Yacquub",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/somali-yaqoub/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/somali-yaqoub/{juz}.json",
+          "juz_fp": ["bc517b17", "310db4c1", "28a41599", "b7503329", "3e578248", "4c7378b4", "b5b47ec2", "8cfadcac", "9fd2d8f1", "849a1121", "f664bb7b", "754da51b", "e54a7656", "dc5e4a43", "142cb687", "f6e8bcdd", "916f017f", "3d13d59c", "1e7d3e5e", "8b0a3cc6", "61c64da9", "d8c5860f", "d08f230a", "9581ce9f", "0363b851", "63817785", "c5b006a7", "d4522444", "a398d08b", "3c9cdee7"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900043,
+          "slug": "somali-abduh",
+          "name": "Turjumida macnaha – Maxamuud Maxamed Cabduh",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/somali-abduh/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/somali-abduh/{juz}.json",
+          "juz_fp": ["4e9cbeb6", "93269826", "e9097df8", "edb15a2f", "cea3ee4e", "8e6ec28d", "5f3dd7a9", "3142bf2f", "d51e0736", "736f0787", "ddc40613", "6351ba2b", "2df0b2ba", "08d39656", "45eeb14e", "c6b551f0", "f09130ef", "de27fb3c", "2a7151cb", "2aa62bd7", "ce047fd2", "c64c4f19", "d171e9d6", "64081ea3", "37ee6f42", "bd99b7c7", "3ccfafc2", "003ea057", "1e205089", "6e4ae71b"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "yo": {
+      "name_en": "Yoruba",
+      "name_native": "Yorùbá",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900044,
+          "slug": "yoruba-mikail",
+          "name": "Ṣiṣe ongbifọ awọn itumọ – Abu Roheemah Mikail",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/yoruba-mikail/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/yoruba-mikail/{juz}.json",
+          "juz_fp": ["b30a79d4", "3df37a07", "442fe626", "6f3759c6", "6824c5af", "06b15197", "d0f9b915", "0f8f93a5", "b51113bb", "76795a12", "2ec5e909", "c038e1c8", "4355375f", "8ffbf3f6", "859335ce", "d8df57f7", "ddebffc9", "d9159af9", "115aec5f", "4ca84f11", "687e7b5a", "ebf8be2f", "43f80bb4", "6bac5001", "7c7c134e", "01f8eb5a", "6ca16a30", "9f3c35b1", "e96169e7", "34093134"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "dv": {
+      "name_en": "Dhivehi",
+      "name_native": "ދިވެހި",
+      "direction": "rtl",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900045,
+          "slug": "dhivehi-presidents-office",
+          "name": "Translation of the meanings – Office of the President of Maldives",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/dhivehi-presidents-office/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/dhivehi-presidents-office/{juz}.json",
+          "juz_fp": ["511f1026", "d6a6edfb", "100d155b", "9617962e", "a5bfca37", "e36befef", "bdc1c83c", "77d5f377", "8eb8fef3", "1ad723d2", "43400e31", "4599908c", "14025dbd", "c0a59561", "70c6bdd6", "23203cf2", "1864240d", "44f99c84", "5d2fb933", "872e716b", "c1db0605", "05089f07", "51f94321", "4eba2feb", "e9df3550", "b24c2344", "b4a0e208", "d858ed6b", "367150f4", "b662384d"],
+          "kind": "translation"
+        },
+        {
+          "qul_id": 900046,
+          "slug": "dhivehi-abu-bakr-ibrahim",
+          "name": "Translation of the meanings – Abu Bakr Ibrahim Ali",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/dhivehi-abu-bakr-ibrahim/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/dhivehi-abu-bakr-ibrahim/{juz}.json",
+          "juz_fp": ["f69660ee", "d8b12d9e", "03f85e47", "761379ac", "7698a683", "466b5c82", "ee61f4db", "37f99895", "43422f13", "36adad26", "5e35123c", "5ccd8f39", "ac53b9d9", "28ffb25d", "9daf56a2", "935dc9c4", "f2856c97", "ab851d13", "d633e53c", "37f886ba", "6a0322d9", "9f3eefd5", "f1706953", "2c3399df", "6e9a9369", "5a4b46ca", "6fb2e2bc", "9e6d4f45", "6081153b", "47a714d8"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "he": {
+      "name_en": "Hebrew",
+      "name_native": "עברית",
+      "direction": "rtl",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900047,
+          "slug": "hebrew-darussalam",
+          "name": "תרגום משמעויות הקוראן – מרכז דאר אל-סלאם",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/hebrew-darussalam/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/hebrew-darussalam/{juz}.json",
+          "juz_fp": ["2e1485b4", "f00f5e33", "140f3c69", "43da40a1", "293b08cc", "b9c15485", "a9a69155", "9fa60809", "1cf6e7f6", "77135eab", "e4d81a12", "07fca840", "ef0ae626", "3ce85dee", "79c42fa8", "dbc57657", "68d4c7ea", "519aa882", "67dd412a", "2b0193ac", "73cd3cd0", "1e6c7374", "7a6caf6c", "aaa02765", "261b3ec1", "fdc81f54", "b6607e79", "06d4b0e3", "d1d13f4a", "c01c215f"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "lg": {
+      "name_en": "Luganda",
+      "name_native": "Luganda",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900048,
+          "slug": "luganda-adf",
+          "name": "Translation of the meanings – African Development Foundation",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/luganda-adf/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/luganda-adf/{juz}.json",
+          "juz_fp": ["057261a0", "eeafc4d0", "405378bc", "89a29cdc", "6d9bad78", "523181aa", "ac72a1ac", "0e66619b", "0d3fe938", "bf1bd53f", "46572247", "16b20227", "493f578d", "d40e8c83", "e345d34d", "2930dc6f", "5a3eca84", "eaff4ed8", "c21dc115", "e4e0dd4f", "c714ca28", "7f74cedb", "48b15cfc", "2682d76f", "a58f89fe", "ed0906ad", "5e0a3308", "0a0e43eb", "c1a499bb", "4b6b5558"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "mr": {
+      "name_en": "Marathi",
+      "name_native": "मराठी",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900049,
+          "slug": "marathi-ansari",
+          "name": "अर्थांचा अनुवाद – मुहम्मद शफी अन्सारी",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/marathi-ansari/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/marathi-ansari/{juz}.json",
+          "juz_fp": ["2d4e8cb3", "4b2d9980", "568a10ee", "9ad2be3e", "0ca2f800", "8f14c1fd", "2e24bc1b", "7dd18319", "ba9caf5c", "129dbdcd", "f0427d62", "bf6cc9cb", "4dbf9347", "20dcdd16", "f4d38086", "3a480b93", "eeaa9283", "a699eafa", "b700aa45", "d173b181", "c624846c", "e71d587b", "74504398", "5f311e14", "e4f4ea3b", "43adee2f", "58736260", "62d1c176", "f89f9273", "d6de75cd"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "sd": {
+      "name_en": "Sindhi",
+      "name_native": "سنڌي",
+      "direction": "rtl",
+      "repos": [
+        "Tafseer-Additional-3"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900050,
+          "slug": "sindhi-amroti",
+          "name": "معنيٰ جو ترجمو – تاج محمود امروٽي",
+          "repo": "Tafseer-Additional-3",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-3@main/sindhi-amroti/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-3/main/sindhi-amroti/{juz}.json",
+          "juz_fp": ["c35a815b", "270e0bef", "5ae8d12a", "b0922009", "fcca6a4a", "37223abf", "bf250094", "d2cc6e0c", "9ba9cbaa", "7a9f3065", "e894d545", "3da769ec", "d8b17278", "20fdc866", "f32213bc", "23784625", "ad2617d7", "16a7030e", "d0d792f2", "886209c0", "898f5b7d", "d33b10a7", "a2eae03b", "efa59698", "9594fe3e", "17a9a078", "dd5781a5", "bc3df70b", "1e1cf041", "8da963fb"],
+          "kind": "translation"
+        }
+      ]
+    },
+    "yao": {
+      "name_en": "Yao",
+      "name_native": "Chiyao",
+      "direction": "ltr",
+      "repos": [
+        "Tafseer-Additional-2"
+      ],
+      "tafsirs": [
+        {
+          "qul_id": 900051,
+          "slug": "yao-silika",
+          "name": "Translation of the meanings – Abdul Hamid Silika",
+          "repo": "Tafseer-Additional-2",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/yao-silika/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/yao-silika/{juz}.json",
+          "juz_fp": ["ca6eb1eb", "b6415d6c", "976a4130", "e8eee95e", "bafdbfd5", "5d69ffb6", "93fefba6", "808aeffb", "d8129afe", "bfb75039", "255848a9", "188a74ab", "2f60dc8f", "13e85bfb", "9e751bc1", "971d24e0", "f97f209a", "da5c7885", "16793ae1", "14716eed", "7997c286", "e1055b85", "dbcc774e", "142c3a13", "b8907749", "c4524fb4", "7e30aa60", "7b4ec4c9", "20ee53f9", "69fb2c1d"],
+          "kind": "translation"
+        }
+      ]
     }
   }
 }
