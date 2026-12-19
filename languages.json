@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-19",
   "source": "qul.tarteel.ai",
   "languages": {
     "ar": {
@@ -643,7 +643,7 @@
           "repo": "Tafseer-English",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-English@main/ibn-kathir/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-English/main/ibn-kathir/{juz}.json",
-          "juz_fp": ["6954b5ab", "20cfd362", "79ca0a3b", "5e1b825d", "4513a3b9", "e741b6b6", "cb77d60d", "f9e6b78d", "c11eeb80", "2e910a88", "2595ad2b", "a7276d1e", "f73ec284", "f895ec8f", "cffaabda", "484feeda", "c2d689c9", "199e0626", "d55498ab", "297e3be1", "ec17088a", "57b23044", "e4893541", "7e851b51", "e5039ee1", "00a54684", "689acf96", "fca92002", "51d7f8aa", "52424a39"]
+          "juz_fp": ["934aa8b5", "20cfd362", "79ca0a3b", "5e1b825d", "4513a3b9", "e741b6b6", "cb77d60d", "f9e6b78d", "c11eeb80", "2e910a88", "2595ad2b", "a7276d1e", "f73ec284", "f895ec8f", "cffaabda", "484feeda", "c2d689c9", "199e0626", "d55498ab", "297e3be1", "ec17088a", "57b23044", "e4893541", "7e851b51", "e5039ee1", "00a54684", "6f2175e7", "fca92002", "51d7f8aa", "52424a39"]
         },
         {
           "qul_id": 42,
@@ -662,6 +662,15 @@
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-English@main/english-al-mukhtasar/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-English/main/english-al-mukhtasar/{juz}.json",
           "juz_fp": ["a752e5f5", "258ce410", "0f705d06", "caaa95ca", "0a950d01", "4d9984e5", "63ca5cd4", "0766be37", "ad3a0eb9", "4a3a3b47", "9dfc312e", "bac64904", "295ac887", "2a76bbd2", "1d664fef", "15e17056", "43d0121e", "d4e888eb", "45af8955", "2d714c03", "33308b10", "ce095d83", "5319d391", "118c2ee1", "42d50bba", "475cf287", "2b50e07e", "570901a6", "4873897d", "4477489c"]
+        },
+        {
+          "qul_id": 573,
+          "slug": "al-jalalayn-english",
+          "name": "Tafsir Al Jalalayn - English",
+          "repo": "Tafseer-English",
+          "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-English@main/al-jalalayn-english/{juz}.json",
+          "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-English/main/al-jalalayn-english/{juz}.json",
+          "juz_fp": ["a0346c69", "9cea2f7e", "a459ae36", "fd873b3c", "e06fd5d1", "14baabd1", "dbd83da9", "ea5e3573", "53a52263", "e526e199", "a8f37a02", "8f83099d", "ac5935fb", "235ed9fc", "ae5938bf", "d0ba108b", "38b30372", "9e232498", "28407d98", "c89a9a8f", "899ca15e", "9eddde7f", "462cbaad", "9b99e9c0", "e2aea712", "6780033c", "d26eade4", "7fd6e7a3", "d9f70292", "162945c2"]
         }
       ]
     },
