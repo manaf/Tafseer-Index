@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "qul.tarteel.ai",
   "languages": {
     "ar": {
@@ -1452,7 +1452,7 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/lithuanian-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/lithuanian-rowwad/{juz}.json",
-          "juz_fp": ["8024279a", "ef7c78d7", "7c027ce6", "420d894b", "5f60ff71", "c58f342c", "29f1bfad", "593b0366", "524df436", "51499019", "bdb39cfc", "87e2b495", "6d63e8e1", "9920045f", "2f93ff75", "90f2bfbf", "e3f3c584", "d2287247", "d67b9b3d", "17891beb", "4de62997", "9a359e2a", "cb01fb96", "6e3241a8", "b76b2537", "df0e48e5", "e809978d", "fc5885b6", "22972c56", "88f9d5f9"],
+          "juz_fp": ["dadbc0f4", "327ba974", "41b59f62", "ba9f8821", "a7bf0fe1", "10a568c0", "58a56b49", "09eff727", "1f12f959", "3da622ee", "7d5cf37a", "c38c919c", "023a5966", "fd310ab6", "5e24a32d", "0098892f", "903004bc", "17294a3a", "654c8cc5", "c0d557c8", "480c83ea", "c95b344f", "49775d76", "cf0d3941", "529b84e3", "9aa1a5be", "7f040079", "c45f03d4", "7ccd14b7", "b854fc67"],
           "kind": "translation"
         }
       ]
@@ -1492,7 +1492,7 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/georgian-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/georgian-rowwad/{juz}.json",
-          "juz_fp": ["52e7c384", "30aaac8e", "e2bce37a", "f6d91295", "0164268b", "b72531cc", "e97993a9", "6d4332d7", "009ed042", "62f0da07", "8f0df154", "751e5346", "8411e34b", "6cda5749", "38ec56ae", "9d5a538b", "7552d845", "285c12d6", "0cbd0f1b", "99986e04", "37fff08b", "dd112171", "b3a05e70", "e094801b", "5b4b0c97", "688c9960", "9f7bd12a", "9680f596", "a942a20e", "d656dbd4"],
+          "juz_fp": ["cf39f8d6", "38246945", "86b083d3", "9e67bf42", "27e9ded6", "dc848918", "ca55ae68", "1936e161", "a0ebdb14", "6fc66107", "aafcbae7", "66b3c517", "45ec96aa", "0c3ac44e", "d6b7a7b3", "41691bbf", "f2b20bce", "63a5d72b", "3bf41b94", "ab467918", "4da503cf", "f11af1f1", "52fb1a3b", "992e47e0", "a23928db", "ab2b3b09", "791e72a8", "2ea43b55", "03d6c17f", "14b365de"],
           "kind": "translation"
         }
       ]
@@ -1512,7 +1512,7 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swahili-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swahili-rowwad/{juz}.json",
-          "juz_fp": ["88979525", "1ecadc0e", "4d315c42", "d97bf31e", "36bf488b", "8ea1935f", "28dd6705", "be3dc64f", "6374743b", "28b05609", "68ca49c6", "4bd10e42", "0c9b119e", "bff7a914", "a16b12e0", "bbef3165", "ebf13925", "4fbb2282", "884aabdb", "98ae4285", "1359f47a", "8240e702", "3cd4204c", "2523a7fa", "dade708c", "8c7b0a46", "1f3023c9", "9368b355", "b724b3a5", "7ce20897"],
+          "juz_fp": ["ffd538ad", "0864ab5c", "0dac5f72", "1917285e", "c53bdb6f", "1a826563", "3f3bdca3", "fc91d97f", "56462b5a", "7d772700", "182d4853", "618e3e75", "ea977877", "ac67df21", "6ec8ca9f", "dc4cab7c", "3e2450a3", "149c2791", "431fa00d", "c16a00e6", "de7af161", "55ae7eb4", "f7fc7515", "d3488fcd", "7e8c67a3", "b9d78477", "e79241ab", "ee9e7fb4", "10246cc8", "337ac574"],
           "kind": "translation"
         }
       ]
@@ -1532,7 +1532,7 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/hausa-gumi/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/hausa-gumi/{juz}.json",
-          "juz_fp": ["26eb5bce", "ab72fb85", "2367b397", "1e715c0c", "12e9de04", "80e93926", "b9cc1d81", "a6ba0e87", "d14b457a", "bb0adb6d", "a724deff", "c84c6ab2", "d34f6f50", "44fadb8a", "db954beb", "fd0bfb8d", "e0e02c8e", "7f76b3d5", "562f2ad1", "0058de9c", "c83dcf6c", "648e7db6", "7d4a132f", "51c5fa92", "f7f88e60", "88d07f2f", "fc5d469e", "4a2f8667", "3740dd27", "f8cd8c5f"],
+          "juz_fp": ["6a7511f6", "2c7fafaf", "d8b33815", "44286a0b", "8289e5f1", "5ca3ea63", "b699536a", "38e60ea3", "7e66d66e", "82003376", "b34885c4", "62066931", "b422b689", "de9beed3", "b886de6e", "6838194c", "c16a7dc5", "3496ee94", "6967683c", "22500c8e", "ed2d6680", "3d0d4ac0", "d9e1ff39", "797f376a", "eaeb9104", "b7a6fa65", "e1d9fe51", "e2d45778", "f23cff2a", "e759ec6d"],
           "kind": "translation"
         }
       ]
@@ -1792,7 +1792,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/afar-hamza/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/afar-hamza/{juz}.json",
-          "juz_fp": ["fdabf098", "049238c1", "ff515f0c", "cc7a2ed4", "46622d53", "fdcdf95d", "54c42873", "d043ca28", "05639ad2", "53f4b530", "72388f17", "2c16ebe7", "b3f0ca3f", "5fad6a43", "3f8f827e", "068d2db1", "ab58deea", "1f1fa615", "7f546a34", "061464c5", "e12ab989", "fbb14965", "fba04e61", "c0e2dac6", "355e0062", "067d06d8", "c735c4b5", "a3236cee", "f789d697", "e3f99bf9"],
+          "juz_fp": ["3a7cbad0", "136c40b6", "d571853d", "f9f8fb5e", "884d8bb5", "311eb759", "85be1ca3", "84294953", "0127fedc", "eb1d9caa", "3f849972", "e6827b9f", "c23786d7", "807a42ae", "1435ada0", "7fb59ae8", "6db8b053", "e24c4eca", "21aec36b", "b9dea6f5", "9795cb01", "6c0bdf46", "c6f46030", "b1368d57", "761fdf4f", "e2443b6c", "814c4ea0", "e50046dd", "b9b6ec98", "b63437bf"],
           "kind": "translation"
         }
       ]
@@ -1882,7 +1882,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/catalan-team/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/catalan-team/{juz}.json",
-          "juz_fp": ["5939c5f6", "f88330e6", "f77c4ea3", "1707c0b4", "e34caa16", "6a4a1d72", "578bcfc8", "d433aa3f", "44748994", "c3f95c60", "4a03dd8c", "7bd23e44", "92b03503", "280490b9", "f692cfec", "c01f7c84", "5e074e87", "cc4ff85e", "b697b444", "da061ecc", "088013f7", "475da5cb", "1c870ded", "d8cca137", "32d9bb22", "9d0cda30", "effe549a", "9b840c07", "964bdf00", "d7dfc579"],
+          "juz_fp": ["ee949fb8", "80c3d9d5", "f77c4ea3", "1707c0b4", "e34caa16", "6a4a1d72", "578bcfc8", "d433aa3f", "44748994", "c3f95c60", "4a03dd8c", "7bd23e44", "92b03503", "280490b9", "f692cfec", "93e67726", "5e074e87", "cc4ff85e", "b697b444", "da061ecc", "088013f7", "475da5cb", "1c870ded", "d8cca137", "32d9bb22", "9d0cda30", "effe549a", "9b840c07", "964bdf00", "d7dfc579"],
           "kind": "translation"
         }
       ]
@@ -1962,7 +1962,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kirundi-gahiti/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kirundi-gahiti/{juz}.json",
-          "juz_fp": ["555128cc", "c0736adc", "6b3fb965", "92a1354e", "d0286f32", "f2231993", "2647d07a", "43ef7ef7", "8c2dd647", "e5fb8b82", "b9416c2d", "13089cff", "6b6d06c8", "586edd28", "2334ae89", "ff5558f1", "53817b94", "1e4da34b", "f6db6bac", "063faf69", "b36b9df2", "20755b2c", "75a94671", "8d8a6c73", "9b535e26", "ed10456d", "4c281f1d", "e4e6a8ee", "7f27aa45", "60a241b5"],
+          "juz_fp": ["d091bc0c", "d85f64b0", "ed668951", "ec77270f", "50a783ee", "a55a7c3c", "bcf70313", "6be73edd", "11b75277", "d7737a6e", "acd10d8b", "6f876952", "c7811f2a", "ad4d915a", "97fc09fb", "cb879aa7", "d641787e", "fb5c5325", "5c2da1b4", "49ec13de", "99e90a78", "d0e75c12", "4781c998", "0c17e6fe", "fe7bfc0d", "287bc1f6", "3cdd6a14", "833f1825", "4b04d883", "560ec48a"],
           "kind": "translation"
         }
       ]
@@ -2062,7 +2062,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/romanian-islam4ro/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/romanian-islam4ro/{juz}.json",
-          "juz_fp": ["f3bb295c", "53163b8b", "f8bc29f0", "c5dc66b9", "5df72c28", "2771dfdc", "d57d48a5", "1f384e80", "f58b7f30", "73fb1564", "af5816f2", "6e61fc83", "3c44c757", "17939b16", "eabaa6ef", "c22ef32a", "95f3ae16", "6b3f1cba", "3df4afc4", "58a56039", "df646df1", "746c98d5", "0e8b16a4", "edea0b5f", "2b4e1cfa", "3409fc73", "ea4c052d", "dc111efb", "6a6270f0", "738bd28a"],
+          "juz_fp": ["5c5994cb", "bf5f8082", "72176ad0", "1308665d", "a837a2f0", "09bbc323", "f1e002fd", "9beea06c", "ff0b1b0e", "dd28377b", "c96a299b", "6b04b5b6", "5c90d601", "dce4f2c6", "0cbd647c", "08ea45d6", "6fefcae1", "1a42c0cf", "ff55ec16", "2035672d", "421b0233", "c46a762a", "b13fe127", "cca2558f", "e860e7b7", "f79c750d", "17074429", "53d4c19e", "ef7ff88e", "957dc4ae"],
           "kind": "translation"
         },
         {
@@ -2092,7 +2092,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/somali-yaqoub/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/somali-yaqoub/{juz}.json",
-          "juz_fp": ["bc517b17", "310db4c1", "28a41599", "b7503329", "3e578248", "4c7378b4", "b5b47ec2", "8cfadcac", "9fd2d8f1", "849a1121", "f664bb7b", "754da51b", "e54a7656", "dc5e4a43", "142cb687", "f6e8bcdd", "916f017f", "3d13d59c", "1e7d3e5e", "8b0a3cc6", "61c64da9", "d8c5860f", "d08f230a", "9581ce9f", "0363b851", "63817785", "c5b006a7", "d4522444", "a398d08b", "3c9cdee7"],
+          "juz_fp": ["08b420f6", "310db4c1", "28a41599", "b7503329", "3e578248", "4c7378b4", "b5b47ec2", "8cfadcac", "9fd2d8f1", "849a1121", "f664bb7b", "754da51b", "e54a7656", "dc5e4a43", "142cb687", "f6e8bcdd", "916f017f", "3d13d59c", "1e7d3e5e", "8b0a3cc6", "61c64da9", "d8c5860f", "d08f230a", "9581ce9f", "0363b851", "63817785", "c5b006a7", "d4522444", "a398d08b", "3c9cdee7"],
           "kind": "translation"
         },
         {
@@ -2122,7 +2122,7 @@
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/yoruba-mikail/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/yoruba-mikail/{juz}.json",
-          "juz_fp": ["b30a79d4", "3df37a07", "442fe626", "6f3759c6", "6824c5af", "06b15197", "d0f9b915", "0f8f93a5", "b51113bb", "76795a12", "2ec5e909", "c038e1c8", "4355375f", "8ffbf3f6", "859335ce", "d8df57f7", "ddebffc9", "d9159af9", "115aec5f", "4ca84f11", "687e7b5a", "ebf8be2f", "43f80bb4", "6bac5001", "7c7c134e", "01f8eb5a", "6ca16a30", "9f3c35b1", "e96169e7", "34093134"],
+          "juz_fp": ["50966eae", "5a160b9d", "28650f78", "556d7c8f", "c667b72c", "bbae892f", "dbf9c1f6", "a5c81eb5", "1aef44c9", "6be77f52", "b9d194a8", "172610c5", "1eb2bf81", "b1181794", "dfdbaf03", "9937df04", "28dd4263", "82b2f3c5", "1adcd5d1", "336b7d8e", "526d0067", "31407736", "ec15b59e", "7d998879", "e4a2cfd9", "3a5da9b7", "2f00eb0a", "bca67ff3", "3f3c6cbe", "70dc4e74"],
           "kind": "translation"
         }
       ]
