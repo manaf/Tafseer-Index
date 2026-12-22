@@ -1591,7 +1591,7 @@
         {
           "qul_id": 900004,
           "slug": "swedish-rowwad",
-          "name": "Översättning av innebörder – Rowad översättning",
+          "name": "Översättning av innebörder – Rowwad översättning",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swedish-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swedish-rowwad/{juz}.json",
