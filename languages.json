@@ -1522,7 +1522,7 @@
         {
           "qul_id": 900001,
           "slug": "german-rowwad",
-          "name": "Übersetzung der Bedeutungen – Rowwad",
+          "name": "Die deutsche Übersetzung - Ruwwad Zentrum für Übersetzungen.",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/german-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/german-rowwad/{juz}.json",
@@ -1568,7 +1568,7 @@
         {
           "qul_id": 900003,
           "slug": "dutch-rowwad",
-          "name": "Vertaling van de betekenis – Rowwad Vertaalcentrum",
+          "name": "Nederlandse vertaling - Centrum van Pionier Vertalers.",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/dutch-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/dutch-rowwad/{juz}.json",
@@ -1591,7 +1591,7 @@
         {
           "qul_id": 900004,
           "slug": "swedish-rowwad",
-          "name": "Översättning av innebörder – Rowwad översättning",
+          "name": "Svensk översättning – Rowad översättning",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swedish-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swedish-rowwad/{juz}.json",
@@ -1614,7 +1614,7 @@
         {
           "qul_id": 900005,
           "slug": "portuguese-helmi-nasr",
-          "name": "Tradução dos significados – Helmy Nasr",
+          "name": "Tradução para o português - Helmy Nasr",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/portuguese-helmi-nasr/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/portuguese-helmi-nasr/{juz}.json",
@@ -1637,7 +1637,7 @@
         {
           "qul_id": 900006,
           "slug": "greek-rowwad",
-          "name": "Μετάφραση των νοημάτων – Κέντρο Μεταφράσεων Rowwad",
+          "name": "Greek Translation - Rowwad Translation Center",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/greek-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/greek-rowwad/{juz}.json",
@@ -1660,7 +1660,7 @@
         {
           "qul_id": 900007,
           "slug": "croatian-rowwad",
-          "name": "Prijevod značenja – Prevoditeljski centar Ruvvad",
+          "name": "Prijevod na hrvatski jezik – Prevoditeljski centar Ruvvad",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/croatian-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/croatian-rowwad/{juz}.json",
@@ -1683,7 +1683,7 @@
         {
           "qul_id": 900008,
           "slug": "lithuanian-rowwad",
-          "name": "Reikšmių vertimas – Ruad vertimų centras",
+          "name": "Vertimas į lietuvių k. - Ruad vertimų centras",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/lithuanian-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/lithuanian-rowwad/{juz}.json",
@@ -1706,7 +1706,7 @@
         {
           "qul_id": 900009,
           "slug": "ukrainian-yakubovych",
-          "name": "Переклад значень – Михайло Якубович",
+          "name": "Переклад українською мовою — Михайло Якубович",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/ukrainian-yakubovych/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/ukrainian-yakubovych/{juz}.json",
@@ -1729,7 +1729,7 @@
         {
           "qul_id": 900010,
           "slug": "georgian-rowwad",
-          "name": "მნიშვნელობების თარგმანი – Rowwad",
+          "name": "ქართული თარგმანი",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/georgian-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/georgian-rowwad/{juz}.json",
@@ -1752,7 +1752,7 @@
         {
           "qul_id": 900011,
           "slug": "swahili-rowwad",
-          "name": "Tarjama ya maana mbalimbali – Kituo cha Tarjama cha Rowwad",
+          "name": "Tarjama ya Kiswahili - Kituo cha Tarjama cha Rowwad",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/swahili-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/swahili-rowwad/{juz}.json",
@@ -1775,7 +1775,7 @@
         {
           "qul_id": 900012,
           "slug": "hausa-gumi",
-          "name": "Fassarar Ma'anoni – Abubakar Gumi",
+          "name": "Fassarar Hausa - Abubakar Gumi",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/hausa-gumi/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/hausa-gumi/{juz}.json",
@@ -1798,7 +1798,7 @@
         {
           "qul_id": 900013,
           "slug": "moore-rowwad",
-          "name": "Mɑɑnɑ-rãmbã lebgre – Rowwad",
+          "name": "Sẽn lebg ne Moorã - Goɑmã lebgr sãntrã",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/moore-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/moore-rowwad/{juz}.json",
@@ -1821,7 +1821,7 @@
         {
           "qul_id": 900014,
           "slug": "oromo-rowwad",
-          "name": "Hiikaa hiikaawwanii – Wiirtuu Ruwwaada Tarjamaa",
+          "name": "Hiikka Afaan Oromoo - Wiirtuu Ruwwaada Tarjamaa",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/oromo-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/oromo-rowwad/{juz}.json",
@@ -1844,7 +1844,7 @@
         {
           "qul_id": 900015,
           "slug": "amharic-sadiq",
-          "name": "የመልዕክት ትርጉም – በመሐመድ ሳዲቅ",
+          "name": "የአማርኛ ትርጉም - በመሐመድ ሳዲቅ",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/amharic-sadiq/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/amharic-sadiq/{juz}.json",
@@ -1867,7 +1867,7 @@
         {
           "qul_id": 900016,
           "slug": "malagasy-rowwad",
-          "name": "Fandikana ny hevitra – Rowwad",
+          "name": "Malagasy Translation - Rowwad Translation Center",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/malagasy-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/malagasy-rowwad/{juz}.json",
@@ -1890,7 +1890,7 @@
         {
           "qul_id": 900017,
           "slug": "korean-hamid-choi",
-          "name": "의미 번역 – 하미드 최",
+          "name": "한국어 번역 - 하미드 최",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/korean-hamid-choi/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/korean-hamid-choi/{juz}.json",
@@ -1913,7 +1913,7 @@
         {
           "qul_id": 900018,
           "slug": "kazakh-altai",
-          "name": "Мағыналарының аудармасы – Халифа Алтай",
+          "name": "Kazakh Translation - Khalifa Altai",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kazakh-altai/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kazakh-altai/{juz}.json",
@@ -1936,7 +1936,7 @@
         {
           "qul_id": 900019,
           "slug": "tajik-rowwad",
-          "name": "Тарҷумаи маъноҳо – Маркази тарҷумаи «Руввод»",
+          "name": "Тарҷумаи тоҷикӣ - Маркази тарҷумаи \"Руввод\"",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/tajik-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/tajik-rowwad/{juz}.json",
@@ -1949,7 +1949,7 @@
         {
           "qul_id": 900020,
           "slug": "tajik-khoja-mirov",
-          "name": "Тарҷумаи маъноҳо – Хуҷамиров Хуҷамир",
+          "name": "Тарҷумаи тоҷикӣ - Хуҷамиров Хуҷамир",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/tajik-khoja-mirov/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/tajik-khoja-mirov/{juz}.json",
@@ -1972,7 +1972,7 @@
         {
           "qul_id": 900021,
           "slug": "gujarati-al-omari",
-          "name": "શબ્દોનું ભાષાંતર – રબ્બિલ ઉમરી",
+          "name": "ગુજરાતી ભાષામાં અનુવાદ - રબ્બિલ ઉમરી",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/gujarati-al-omari/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/gujarati-al-omari/{juz}.json",
@@ -1995,7 +1995,7 @@
         {
           "qul_id": 900022,
           "slug": "kannada-hamza-butur",
-          "name": "ಅರ್ಥಗಳ ಅನುವಾದ – ಹಂಝ ಪುತ್ತೂರು",
+          "name": "ಕನ್ನಡ ಅನುವಾದ - ಹಂಝ ಪುತ್ತೂರು",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kannada-hamza-butur/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kannada-hamza-butur/{juz}.json",
@@ -2008,7 +2008,7 @@
         {
           "qul_id": 900023,
           "slug": "kannada-bashir-misuri",
-          "name": "ಅರ್ಥಗಳ ಅನುವಾದ – ಬಶೀರ್ ಮೈಸೂರಿ",
+          "name": "ಕನ್ನಡ ಅನುವಾದ - ಬಶೀರ್ ಮೈಸೂರಿ",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kannada-bashir-misuri/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kannada-bashir-misuri/{juz}.json",
@@ -2031,7 +2031,7 @@
         {
           "qul_id": 900024,
           "slug": "bisaya-rowwad",
-          "name": "Paghubad sa mga kahulugan – Rowwad",
+          "name": "Filipino Translation (Bisayan) - Rowwad Translation Center",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/bisaya-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/bisaya-rowwad/{juz}.json",
@@ -2054,7 +2054,7 @@
         {
           "qul_id": 900025,
           "slug": "maguindanao-rowwad",
-          "name": "Translation of the meanings – Rowwad",
+          "name": "Filipino Translation (Maguindanaon) - Rowwad Translation Center",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/maguindanao-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/maguindanao-rowwad/{juz}.json",
@@ -2077,7 +2077,7 @@
         {
           "qul_id": 900026,
           "slug": "afar-hamza",
-          "name": "Addaffakni maqnisiyya – Macmuud Qabdulqhaadir Camza",
+          "name": "Qafar afih tarjamatih maqnisso - Macmuud Qabdulqhaadir Camza",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/afar-hamza/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/afar-hamza/{juz}.json",
@@ -2100,7 +2100,7 @@
         {
           "qul_id": 900027,
           "slug": "akan-harun-ismail",
-          "name": "Translation of the meanings – Harun Ismail",
+          "name": "Nkyerɛaseɛ Akan - Ashanti - Nimdefoɔ (Sheikh) Harun Isma'il",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/akan-harun-ismail/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/akan-harun-ismail/{juz}.json",
@@ -2123,7 +2123,7 @@
         {
           "qul_id": 900028,
           "slug": "nko-kante",
-          "name": "ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߝߏߘߋ߫ ߛߟߏ߬ߡߊ߯ߣߊ߫ ߞߊ߲ߕߍ߫",
+          "name": "ߡߊ߲߬ߘߋ߲߫ ߝߘߏ߬ߓߊ߬ߞߊ߲ \"ߒߞߏ\" ߘߟߊߡߌߘߊ - ߝߏߘߋ߫ / ߛߟߏ߬ߡߊ߯ߣߊ߫ ߞߊ߲ߕߍ߫ ߓߟߏ߫",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nko-kante/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nko-kante/{juz}.json",
@@ -2136,7 +2136,7 @@
         {
           "qul_id": 900029,
           "slug": "nko-baba-mamadi",
-          "name": "ߞߘߐ ߟߎ߬ ߘߟߊߡߌ߬ߘߊ߬ߟߌ – ߓߊ߬ߓߊ߫ ߡߊ߬ߡߊߘߌ߫",
+          "name": "ߡߊ߲߬ߘߋ߲߫ ߝߘߏ߬ߓߊ߬ߞߊ߲ ߘߟߊߡߌߘߊ - ߓߊ߬ߓߊ߫ ߡߊ߬ߡߊߘߌ߫",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nko-baba-mamadi/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nko-baba-mamadi/{juz}.json",
@@ -2159,7 +2159,7 @@
         {
           "qul_id": 900030,
           "slug": "bulgarian-quranenc",
-          "name": "Превод на значенията",
+          "name": "Bulgarian Translation",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/bulgarian-quranenc/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/bulgarian-quranenc/{juz}.json",
@@ -2205,7 +2205,7 @@
         {
           "qul_id": 900032,
           "slug": "dagbani-ghutubo",
-          "name": "Translation of the meanings – Muhammad Baba Ghutubo",
+          "name": "Dagbani Translation - Muhammad Baba Ghutubo",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/dagbani-ghutubo/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/dagbani-ghutubo/{juz}.json",
@@ -2228,7 +2228,7 @@
         {
           "qul_id": 900033,
           "slug": "dari-badakhshani",
-          "name": "ترجمه معانی – محمد انور بدخشانی",
+          "name": "Dari Translation - Muhammad Anwar Badakhshani",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/dari-badakhshani/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/dari-badakhshani/{juz}.json",
@@ -2251,7 +2251,7 @@
         {
           "qul_id": 900034,
           "slug": "kinyarwanda-association",
-          "name": "Ibisobanuro bya Qur'an – Umuryango w'abayisilamu mu Rwanda",
+          "name": "Ibisobanuro bya Qur'an mu rurimi rw'ikinyarwanda - yasobanuwe n'umuryango w'abayisilamu mu Rwanda.",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kinyarwanda-association/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kinyarwanda-association/{juz}.json",
@@ -2274,7 +2274,7 @@
         {
           "qul_id": 900035,
           "slug": "kirundi-gahiti",
-          "name": "Translation of the meanings – Yusuf Gahiti",
+          "name": "Kirundi Translation - Yusuf Gahiti",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kirundi-gahiti/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kirundi-gahiti/{juz}.json",
@@ -2297,7 +2297,7 @@
         {
           "qul_id": 900036,
           "slug": "lingala-balangogo",
-          "name": "Bobongoli maloba – Mohamed Balingongo",
+          "name": "EBONGOLAMI O LOKOTA YA LINGALA - MOHAMED BALINGONGO",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/lingala-balangogo/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/lingala-balangogo/{juz}.json",
@@ -2320,7 +2320,7 @@
         {
           "qul_id": 900037,
           "slug": "macedonian-scholars",
-          "name": "Превод на значењата – Група на учени од Македонија",
+          "name": "Превод на македонски - Група на учени од Македонија",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/macedonian-scholars/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/macedonian-scholars/{juz}.json",
@@ -2365,7 +2365,7 @@
         {
           "qul_id": 900039,
           "slug": "punjabi-arif-haleem",
-          "name": "ਅਰਥਾਂ ਦਾ ਅਨੁਵਾਦ – ਆਰਿਫ਼ ਹਲੀਮ",
+          "name": "ਪੰਜਾਬੀ ਅਨੁਵਾਦ - ਆਰਿਫ਼ ਹਲੀਮ",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/punjabi-arif-haleem/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/punjabi-arif-haleem/{juz}.json",
@@ -2388,7 +2388,7 @@
         {
           "qul_id": 900040,
           "slug": "romanian-islam4ro",
-          "name": "Traducerea sensurilor – Islam4ro",
+          "name": "Romanian Translation - Islam4ro.com",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/romanian-islam4ro/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/romanian-islam4ro/{juz}.json",
@@ -2423,7 +2423,7 @@
         {
           "qul_id": 900042,
           "slug": "somali-yaqoub",
-          "name": "Turjumida macnaha – Cabdullaahi Xasan Yacquub",
+          "name": "Tarjamada Luuqada Soomaaliga - Cabdullaahi Xasan Yacquub",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/somali-yaqoub/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/somali-yaqoub/{juz}.json",
@@ -2458,7 +2458,7 @@
         {
           "qul_id": 900044,
           "slug": "yoruba-mikail",
-          "name": "Ṣiṣe ongbifọ awọn itumọ – Abu Roheemah Mikail",
+          "name": "Ìtumọ̀ sí èdè Yorùbá - Abu Roheemah Mikail",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/yoruba-mikail/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/yoruba-mikail/{juz}.json",
