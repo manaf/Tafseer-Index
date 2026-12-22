@@ -1568,7 +1568,7 @@
         {
           "qul_id": 900003,
           "slug": "dutch-rowwad",
-          "name": "Vertaling van de betekenis – Centrum van Pionier Vertalers",
+          "name": "Vertaling van de betekenis – Rowwad Vertaalcentrum",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/dutch-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/dutch-rowwad/{juz}.json",
@@ -1798,7 +1798,7 @@
         {
           "qul_id": 900013,
           "slug": "moore-rowwad",
-          "name": "Mɑɑnɑ-rãmbã lebgre – Goɑmã lebgr sãntrã",
+          "name": "Mɑɑnɑ-rãmbã lebgre – Rowwad",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/moore-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/moore-rowwad/{juz}.json",
