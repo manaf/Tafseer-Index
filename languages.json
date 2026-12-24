@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "source": "qul.tarteel.ai",
   "languages": {
     "ar": {
@@ -1976,11 +1976,11 @@
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/gujarati-al-omari/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/gujarati-al-omari/{juz}.json",
-          "juz_fp": ["eb50c738", "8909d1ad", "188c1016", "0b88e5ac", "f5f68fb9", "ab74e191", "3085bcca", "c5cae0f2", "a3b11655", "41431598", "92776c65", "e29e46e1", "24de087e", "e6c13851", "7e4d948e", "9fd54b5d", "497bb99e", "39b808ea", "600075d6", "ea53fb83", "6087ebdf", "44742c91", "2f69cd57", "e4e0d793", "889aadd7", "2dca28d9", "1d5015e7", "ba5ea953", "7435c4c9", "f35f8d3d"],
+          "juz_fp": ["cd48770c", "2d238c0c", "2aa07f02", "88db4cf0", "dbf7208d", "56ca9219", "a139adc0", "1d7deb3d", "0643b3c1", "576f3272", "61bce182", "77857b12", "c2bfe921", "959da161", "e24dd851", "f4993781", "1d8e5a39", "8bff02d7", "cc8da8ec", "037cb72a", "c7ae2169", "7db63fb1", "c83a9262", "5627145f", "2518bb67", "302db86b", "fe04a624", "153eb87f", "ae1dca25", "9146a9da"],
           "kind": "translation",
           "source": "QuranEnc.com",
           "source_url": "https://quranenc.com/en/browse/gujarati_omari",
-          "version": "1.1.3"
+          "version": "1.1.4"
         }
       ]
     },
