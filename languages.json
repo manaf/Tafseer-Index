@@ -1545,7 +1545,7 @@
         {
           "qul_id": 900002,
           "slug": "nepali-bayan-maani",
-          "name": "तफ़सीर बयान मआनी अल-क़ुरआन",
+          "name": "تفسير بيان معاني القرآن باللغة النيبالية",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nepali-bayan-maani/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nepali-bayan-maani/{juz}.json",
@@ -2182,7 +2182,7 @@
         {
           "qul_id": 900031,
           "slug": "catalan-team",
-          "name": "Traducció dels significats – Equip de llengua catalana",
+          "name": "الترجمة الكاتالونية - فريق اللغة الكاتالونية",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/catalan-team/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/catalan-team/{juz}.json",
