@@ -1522,7 +1522,7 @@
         {
           "qul_id": 900001,
           "slug": "german-rowwad",
-          "name": "Die deutsche Übersetzung - Ruwwad Zentrum für Übersetzungen.",
+          "name": "Die deutsche Übersetzung - Ruwwad Zentrum für Übersetzungen",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/german-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/german-rowwad/{juz}.json",
@@ -1545,7 +1545,7 @@
         {
           "qul_id": 900002,
           "slug": "nepali-bayan-maani",
-          "name": "تفسير بيان معاني القرآن باللغة النيبالية",
+          "name": "Explaining the Meanings of the Quran in Nepali",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/nepali-bayan-maani/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/nepali-bayan-maani/{juz}.json",
@@ -1568,7 +1568,7 @@
         {
           "qul_id": 900003,
           "slug": "dutch-rowwad",
-          "name": "Nederlandse vertaling - Centrum van Pionier Vertalers.",
+          "name": "Nederlandse vertaling - Centrum van Pionier Vertalers",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/dutch-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/dutch-rowwad/{juz}.json",
@@ -1637,7 +1637,7 @@
         {
           "qul_id": 900006,
           "slug": "greek-rowwad",
-          "name": "Greek Translation - Rowwad Translation Center",
+          "name": "Η ελληνική μετάφραση - Μεταφραστικό Κέντρο Ρουάντ",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/greek-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/greek-rowwad/{juz}.json",
@@ -1867,7 +1867,7 @@
         {
           "qul_id": 900016,
           "slug": "malagasy-rowwad",
-          "name": "Malagasy Translation - Rowwad Translation Center",
+          "name": "Dikan-teny Malagasy - Foibe Rowadi Tarjama",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/malagasy-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/malagasy-rowwad/{juz}.json",
@@ -1913,7 +1913,7 @@
         {
           "qul_id": 900018,
           "slug": "kazakh-altai",
-          "name": "Kazakh Translation - Khalifa Altai",
+          "name": "Қазақ тіліндегі аударма – Халифа Алтай",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/kazakh-altai/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/kazakh-altai/{juz}.json",
@@ -2031,7 +2031,7 @@
         {
           "qul_id": 900024,
           "slug": "bisaya-rowwad",
-          "name": "Filipino Translation (Bisayan) - Rowwad Translation Center",
+          "name": "Hubad sa Filipino (Bisaya) - Rowwad Translation Center",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/bisaya-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/bisaya-rowwad/{juz}.json",
@@ -2054,7 +2054,7 @@
         {
           "qul_id": 900025,
           "slug": "maguindanao-rowwad",
-          "name": "Filipino Translation (Maguindanaon) - Rowwad Translation Center",
+          "name": "Kinisalin sa basa a Pilipino (Maguindanaon) - Markaz Ruwwad At-Tarjamah",
           "repo": "Tafseer-Additional",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional@main/maguindanao-rowwad/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional/main/maguindanao-rowwad/{juz}.json",
@@ -2159,7 +2159,7 @@
         {
           "qul_id": 900030,
           "slug": "bulgarian-quranenc",
-          "name": "Bulgarian Translation",
+          "name": "Български превод",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/bulgarian-quranenc/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/bulgarian-quranenc/{juz}.json",
@@ -2182,7 +2182,7 @@
         {
           "qul_id": 900031,
           "slug": "catalan-team",
-          "name": "الترجمة الكاتالونية - فريق اللغة الكاتالونية",
+          "name": "Catalan Translation - Catalan Language Team",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/catalan-team/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/catalan-team/{juz}.json",
@@ -2228,7 +2228,7 @@
         {
           "qul_id": 900033,
           "slug": "dari-badakhshani",
-          "name": "Dari Translation - Muhammad Anwar Badakhshani",
+          "name": "ترجمه درى - محمد انور بدخشانى",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/dari-badakhshani/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/dari-badakhshani/{juz}.json",
@@ -2251,7 +2251,7 @@
         {
           "qul_id": 900034,
           "slug": "kinyarwanda-association",
-          "name": "Ibisobanuro bya Qur'an mu rurimi rw'ikinyarwanda - yasobanuwe n'umuryango w'abayisilamu mu Rwanda.",
+          "name": "Ibisobanuro bya Qur'an mu rurimi rw'ikinyarwanda - yasobanuwe n'umuryango w'abayisilamu mu Rwanda",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kinyarwanda-association/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kinyarwanda-association/{juz}.json",
@@ -2274,7 +2274,7 @@
         {
           "qul_id": 900035,
           "slug": "kirundi-gahiti",
-          "name": "Kirundi Translation - Yusuf Gahiti",
+          "name": "Insiguro mu Kirundi - Sheikh Yusufu GIHETE",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/kirundi-gahiti/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/kirundi-gahiti/{juz}.json",
@@ -2388,7 +2388,7 @@
         {
           "qul_id": 900040,
           "slug": "romanian-islam4ro",
-          "name": "Romanian Translation - Islam4ro.com",
+          "name": "Traducerea în limba română - Islam4ro.com",
           "repo": "Tafseer-Additional-2",
           "juz_url": "https://cdn.jsdelivr.net/gh/manaf/Tafseer-Additional-2@main/romanian-islam4ro/{juz}.json",
           "juz_url_fallback": "https://raw.githubusercontent.com/manaf/Tafseer-Additional-2/main/romanian-islam4ro/{juz}.json",
